@@ -1,0 +1,7 @@
+interface:
+  display_name: "Thesis Word Format"
+  short_description: "Automate thesis DOCX export and formatting"
+  default_prompt: "Use $thesis-word-format to fix thesis DOCX formatting, regenerate the Word export, and refresh the TOC fields."
+
+policy:
+  allow_implicit_invocation: true
