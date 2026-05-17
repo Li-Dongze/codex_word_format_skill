@@ -22,6 +22,7 @@ Use the headless thesis pipeline, not the GUI. Treat the school guide as the sou
 - Preserve thesis numbering as `第1章`, `1.1`, `1.1.1`.
 - If body headings already contain numbers, disable the `heading_numbering` pipeline step to avoid duplicate numbering.
 - If TOC shows Chinese numerals while the body is Arabic, fix the legacy projection in `src/scene/manager.py` so `heading1` uses Arabic numbering with `第{current}章`, and `heading2`/`heading3` use dotted Arabic templates.
+- If a stray `0` appears before the chapter title in the header, remove the `STYLEREF ... \n` number field and keep only the title `STYLEREF` field.
 
 ## Automation
 - Use `scripts/run_thesis_word_flow.py` when the workspace matches the thesis layout.

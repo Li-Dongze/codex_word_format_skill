@@ -16,3 +16,6 @@ Keep the cover title as a normal paragraph and make sure TOC generation only sca
 Check both layers:
 - `build_thesis_word_headless.py` for source text and paragraph styles
 - `src/scene/manager.py` for numbering projection
+
+## Leading 0 in header
+If a chapter header shows a leading `0`, the header template is still rendering the `STYLEREF ... \n` number field. Remove that number field and keep only the title `STYLEREF` field for body sections.
